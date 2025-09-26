@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f0f4f8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #6a5acd;
+    color: white;
+    padding: 2rem 1rem;
+}
+
+h1 {
+    margin: 0.2rem 0;
+}
+
+.zodiac-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 2rem 0;
+    gap: 0.5rem;
+}
+
+.zodiac-buttons button {
+    background: #fff;
+    border: 2px solid #6a5acd;
+    color: #6a5acd;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.zodiac-buttons button:hover {
+    background: #6a5acd;
+    color: white;
+}
+
+.horoscope {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
